@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "test_id": "COMM-TEST-001",
+  "type": "connectivity_ping",
+  "challenge": "ping-uoaigm1q",
+  "status": "awaiting_reply",
+  "reply_path": "bridge-test/response.json",
+  "reply_expected": {
+    "test_id": "COMM-TEST-001",
+    "challenge": "ping-uoaigm1q",
+    "result": "pong"
+  },
+  "note": "Synthetic test only; no personal data or credentials. Reply on this same test branch, not on main."
+}
